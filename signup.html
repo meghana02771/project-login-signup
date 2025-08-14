@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Sign Up</title>
+    <style>
+        body {
+            background: lightblue;
+            display: flex; 
+            justify-content: center; 
+            align-items: center; 
+            height: 100vh; 
+            margin: 0;
+            font-family: Arial, sans-serif;
+            font-size: 18px; /* bigger text */
+        }
+        .box {
+            background: white;
+            padding: 40px; /* more padding */
+            border-radius: 15px;
+            width: 400px; /* wider box */
+            text-align: left;
+            box-shadow: 0 0 15px rgba(0,0,0,0.2);
+        }
+        input {
+            width: 100%; 
+            padding: 12px; /* bigger input fields */
+            margin: 10px 0; 
+            border: 1px solid #ccc; 
+            border-radius: 5px;
+            font-size: 16px;
+        }
+        button {
+            width: 100%; 
+            padding: 12px; 
+            background: dodgerblue; 
+            color: white; 
+            font-size: 16px;
+            border: none; 
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        a { color: dodgerblue; text-decoration: none; }
+    </style>
+</head>
+<body>
+    <div class="box">
+        <h2 style="text-align:center;">Sign Up</h2>
+        <label>Username</label>
+        <input type="text" placeholder="Enter username">
+        <label>Password</label>
+        <input type="password" placeholder="Password">
+        <label>Email</label>
+        <input type="email" placeholder="Email">
+        <button>Submit</button>
+        <p style="text-align:center;">Already have an account? <a href="login.html">Login</a></p>
+    </div>
+</body>
+</html>
